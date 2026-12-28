@@ -1773,6 +1773,10 @@ footer {
 @media (max-width: 780px) {
   .event-card-grid { grid-template-columns: 1fr; }
 }
+/* A single upcoming event sits centred instead of in the first column */
+@media (min-width: 781px) {
+  .event-card-grid:has(> .event-card:only-child) { grid-template-columns: minmax(0, 360px); justify-content: center; }
+}
 
 /* ---------- Gallery ---------- */
 

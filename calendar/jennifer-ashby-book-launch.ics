@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Illuminate Her Path//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jennifer-ashby-book-launch@illuminateherpath.com
+DTSTAMP:20261228T000000Z
+DTSTART:20270129T020000Z
+DTEND:20270129T043000Z
+SUMMARY:Jennifer Ashby Book Launch: The Energy Prescription — Illuminate H
+ er Path
+LOCATION:Assembly Wealth\, 319 Miller Ave\, Mill Valley\, CA 94941
+DESCRIPTION:An evening with Jennifer Ashby\, DAOM\, LAc\, MS\, celebrating
+  her book The Energy Prescription: Ancient Wisdom and Modern Science for T
+ hriving Through Menopause.\n\nEvent details: https://illuminateherpath.com
+ /events/jennifer-ashby-book-launch/
+URL:https://illuminateherpath.com/events/jennifer-ashby-book-launch/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jennifer Ashby Book Launch: The Energy Prescription
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
