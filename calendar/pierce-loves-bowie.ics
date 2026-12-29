@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Illuminate Her Path//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:pierce-loves-bowie@illuminateherpath.com
+DTSTAMP:20261229T000000Z
+DTSTART:20270126T020000Z
+DTEND:20270126T060000Z
+SUMMARY:Pierce Loves Bowie: 3rd Annual Fun-Raiser for Pierce's Pledge
+LOCATION:Julia Morgan Ballroom\, 465 California Street\, San Francisco\, 
+ CA 94104
+DESCRIPTION:Honoring Golden State Warriors Coach Steve Kerr with Pierce's 
+ Courage to Lead Award. Bowie-themed cocktail attire. VIP early entry 5:00
+  PM.\n\nTickets: https://pro.gofundme.com/event/pierce-loves-bowie/e8320
+ 71
+URL:https://illuminateherpath.com/events/pierce-loves-bowie/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pierce Loves Bowie: Pierce's Pledge Gala
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
